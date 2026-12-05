@@ -1,7 +1,7 @@
+use std::collections::HashMap;
 use std::fs::File;
 use std::io::{self, BufRead};
 use std::path::Path;
-use std::collections::HashMap;
 
 fn main() {
     let path = "input/day01.txt";
@@ -19,7 +19,7 @@ fn main() {
     let mut v: Vec<(&i32, &i32)> = counts.iter().collect();
     v.sort_by(|a, b| a.1.cmp(b.1));
 
-    let answer_part1 = v[v.len()-1].0 * v[v.len()-2].0 * v[v.len()-3].0;
+    let answer_part1 = v[v.len() - 1].0 * v[v.len() - 2].0 * v[v.len() - 3].0;
     let answer_part2 = v[0].0 * v[1].0 * v[2].0;
 
     println!("Answer part 1: {}", answer_part1);
